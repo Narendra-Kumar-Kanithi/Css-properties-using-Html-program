@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Properties Demo</title>
+  <style>
+
+    p { color: red; font-size: 18px; text-transform: uppercase; 
+        word-spacing: 10px; line-height: 1.5; border: 2px solid black; }
+    h1 { font-family: Arial, sans-serif; text-align: center; }
+    h2 { font-weight: bold; letter-spacing: 3px; }
+
+    em { font-style: italic; }
+    a { text-decoration: underline; }
+
+    .bg-box {
+      background-color: lightblue;
+      background-image: url(img.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: top right;
+      margin: 20px;
+      padding: 15px;
+      box-shadow: 5px 5px 10px gray;
+      width: 300px;
+      height: 150px;
+      opacity: 0.9;
+      transition: all 0.3s ease;
+    }
+    .bg-box:hover {
+      transform: rotate(5deg);
+    }
+
+    img { border-radius: 50%; max-width: 100%; float: right; }
+
+    .flex-container {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      border: 2px dashed gray;
+      padding: 10px;
+    }
+
+    .flex-item {
+      background: lightgreen;
+      padding: 20px;
+      width: 100px;
+      text-align: center;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      grid-template-rows: 100px auto;
+      grid-gap: 20px;
+      border: 2px solid blue;
+      margin-top: 20px;
+    }
+
+    .grid-item {
+      background: pink;
+      justify-items: center;
+      align-items: stretch;
+      padding: 10px;
+    }
+
+    @keyframes move {
+      0% { transform: translateX(0); }
+      50% { transform: translateX(50px); }
+      100% { transform: translateX(0); }
+    }
+
+    .animate {
+      animation: move 2s infinite;
+      background: yellow;
+      padding: 10px;
+      width: 150px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CSS Properties Demo</h1>
+  <h2>Heading Example</h2>
+  <p>This is a <em>sample paragraph</em> with <a href="#">a link</a>.</p>
+
+  <div class="bg-box">
+    Background box with image
+    <img src="https://via.placeholder.com/80" alt="circle img">
+  </div>
+
+  <div class="flex-container">
+    <div class="flex-item">One</div>
+    <div class="flex-item">Two</div>
+    <div class="flex-item">Three</div>
+  </div>
+
+  <div class="grid-container">
+    <div class="grid-item">Grid 1</div>
+    <div class="grid-item">Grid 2</div>
+    <div class="grid-item">Grid 3</div>
+    <div class="grid-item">Grid 4</div>
+  </div>
+
+  <div class="animate">I move left and right</div>
+
+</body>
+</html>
